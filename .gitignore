@@ -1,0 +1,18 @@
+# Proyecto-specific generated deliverables should live in derived repositories.
+Documentos/
+
+# LaTeX generated artifacts.
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.toc
+
+# Local editor/tool state.
+.obsidian/
+.playwright-mcp/
